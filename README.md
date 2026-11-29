@@ -29,6 +29,18 @@
 
 Нужны **Python 3.9+** и **Ollama**.
 
+1. Установите Ollama с сайта https://ollama.com/download и запустите приложение.
+2. Скачайте модель:
+   ```bash
+   ollama pull qwen2.5:7b
+   ```
+3. Установите зависимости Python:
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   pip install -r requirements.txt
+   ```
+
 
 ## Запуск
 
